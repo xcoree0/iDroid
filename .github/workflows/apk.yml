@@ -108,8 +108,8 @@ jobs:
 
       - name: Camera provider, mirroring encoder, speaker driver, IPA installer, DNS bridge, location and cellular daemons
         run: |
-          scripts/build-camera.sh
           scripts/build-airplay.sh
+          scripts/build-camera.sh
           scripts/build-audio.sh
           scripts/build-gamepad.sh
           scripts/build-installer.sh
